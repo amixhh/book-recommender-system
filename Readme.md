@@ -1,10 +1,10 @@
-### 📘 README: Book Recommendation System
+### 📘 README: Book Recommender System
 
 ---
 
 #### 📖 Overview
 
-This Book Recommendation System suggests similar books based on a user's selection using collaborative filtering and a trained KNN model. It enhances user experience with a visually engaging Streamlit interface, only recommending books with ratings above 3 and available cover images.
+This Book Recommender System suggests similar books based on a user's selection using collaborative filtering and a trained KNN model. It enhances user experience with a visually engaging Streamlit interface, only recommending books with ratings above 3 and available cover images.
 
 ---
 
@@ -24,8 +24,8 @@ This Book Recommendation System suggests similar books based on a user's selecti
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/yashcahvanweb/Book_recommendation_system-Machine_Learning.git
-   cd Book_recommendation_system-Machine_Learning
+   git clone https://github.com/amixhh/book-recommender-system.git
+   cd book-recommender-system
    ```
 
 2. **Install Dependencies**
